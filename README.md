@@ -26,14 +26,14 @@ The model list should contain `gpt-oss:20b`.
 > **Important:** JARVIS does not bundle Ollama or the GPT-OSS model. Both are separate prerequisites and must be installed on your computer before you can use JARVIS. The GPT-OSS model can require substantial system memory and storage.
 
 ## Installation
-
+You can open the `main.py` if already installed python and `requirements.txt` you can use Jarvis
 The Windows installer (`JARVIS-Setup.exe`) will be published in the **Releases** section when a packaged build is available.
 
 After downloading the installer:
 1. Confirm that Ollama is installed.
 2. Confirm that `gpt-oss:20b` has been downloaded.
 3. Confirm that Ollama is running.
-4. Run `JARVIS-Setup.exe` and follow the setup wizard.
+4. Run `JARVIS-Setup.exe` and follow the setup wizard. OR just open `main.py`
 
 ## Troubleshooting
 
