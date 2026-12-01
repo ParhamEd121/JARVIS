@@ -26,7 +26,7 @@ The project is organized around its existing Agent, Router, Tools, Memory, and U
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/JARVIS.git
+git clone https://github.com/ParhamEd121/JARVIS.git
 cd JARVIS
 ```
 
