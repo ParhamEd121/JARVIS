@@ -44,7 +44,7 @@ JARVIS provides a UI for viewing and managing entries stored in `data/memory.jso
 
 Current version: **v1.0.0**
 
-See the [Releases](https://github.com/YOUR_USERNAME/JARVIS/releases) page for release information.
+See the [Releases](https://github.com/ParhamEd121/JARVIS/releases) page for release information.
 
 ## License
 
