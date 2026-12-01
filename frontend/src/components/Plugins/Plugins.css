@@ -1,0 +1,194 @@
+/* =========================================
+   PLUGIN MANAGER
+========================================= */
+
+.plugins-panel {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    box-sizing: border-box;
+
+    background: #020c11;
+
+    border: 1px solid #12343c;
+
+    color: #8edff2;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.plugins-header {
+    width: 100%;
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    box-sizing: border-box;
+
+    padding: 0 14px;
+
+    background: #031319;
+
+    border-bottom: 1px solid #12343c;
+
+    flex-shrink: 0;
+}
+
+
+.plugins-title {
+    color: #20c7e6;
+
+    font-size: 11px;
+
+    letter-spacing: 2px;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   HEADER BUTTONS
+========================================= */
+
+.plugins-back-button,
+.plugins-refresh-button {
+    height: 28px;
+
+    min-width: 62px;
+
+    padding: 0 10px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    border: 1px solid #145263;
+
+    background: #031319;
+
+    color: #6faebb;
+
+    font-family: inherit;
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.15s ease,
+        background 0.15s ease,
+        color 0.15s ease;
+}
+
+
+.plugins-back-button:hover,
+.plugins-refresh-button:hover {
+    border-color: #20c7e6;
+
+    background: #071d25;
+
+    color: #20c7e6;
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.plugins-content {
+    flex: 1;
+
+    min-height: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.plugins-empty-state {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    text-align: center;
+}
+
+
+.plugins-empty-title {
+    color: #20c7e6;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+}
+
+
+.plugins-empty-text {
+    color: #4d8491;
+
+    font-size: 9px;
+
+    letter-spacing: 1.2px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.plugins-footer {
+    width: 100%;
+    height: 30px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    box-sizing: border-box;
+
+    padding: 0 14px;
+
+    background: #031319;
+
+    border-top: 1px solid #12343c;
+
+    color: #4d8491;
+
+    font-size: 8px;
+
+    letter-spacing: 1.2px;
+
+    flex-shrink: 0;
+}

@@ -1,0 +1,327 @@
+/* =========================================
+   JARVIS APP
+========================================= */
+
+.jarvis-app {
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+
+    position: relative;
+
+    min-width: 0;
+    min-height: 0;
+}
+
+
+/* =========================================
+   MAIN INTERFACE
+========================================= */
+
+.interface {
+
+    width: 100%;
+    height: 100%;
+
+    display: grid;
+
+    /*
+        SIDE PANELS
+        Slightly wider than before
+    */
+
+    grid-template-columns:
+        300px
+        minmax(0, 1fr)
+        300px;
+
+
+    /*
+        CENTER
+        CORE + CHAT
+        NETWORK
+    */
+
+    grid-template-rows:
+        minmax(0, 1fr)
+        130px;
+
+
+    min-width: 0;
+    min-height: 0;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   LEFT SYSTEM
+========================================= */
+
+.system-area {
+
+    grid-column: 1;
+
+    grid-row: 1 / 3;
+
+    min-width: 0;
+    min-height: 0;
+
+    overflow: hidden;
+
+    border-right: 1px solid #12343c;
+}
+
+
+/* =========================================
+   CENTER CORE
+========================================= */
+
+.core-area {
+
+    grid-column: 2;
+
+    grid-row: 1;
+
+    min-width: 0;
+    min-height: 0;
+
+    display: flex;
+
+    align-items: stretch;
+    justify-content: stretch;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   RIGHT STATUS
+========================================= */
+
+.status-panel-area {
+
+    grid-column: 3;
+
+    grid-row: 1 / 3;
+
+    min-width: 0;
+    min-height: 0;
+
+    overflow: hidden;
+
+    border-left: 1px solid #12343c;
+}
+
+
+/* =========================================
+   NETWORK
+========================================= */
+
+.network-area {
+
+    grid-column: 2;
+
+    grid-row: 2;
+
+    min-width: 0;
+    min-height: 0;
+
+    overflow: hidden;
+
+    border-top: 1px solid #12343c;
+}
+.status-panel-area {
+    grid-column: 3;
+    grid-row: 1 / 3;
+
+    min-width: 0;
+    min-height: 0;
+
+    display: grid;
+
+    grid-template-rows:
+        minmax(0, 1fr)
+        170px;
+
+    overflow: hidden;
+
+    border-left: 1px solid #12343c;
+}
+
+
+.status-main {
+    min-width: 0;
+    min-height: 0;
+
+    overflow: hidden;
+}
+
+
+.quick-access-area {
+    min-width: 0;
+    min-height: 0;
+
+    overflow: hidden;
+}
+.system-panel-area {
+    grid-column: 1;
+    grid-row: 1 / 3;
+
+    min-width: 0;
+    min-height: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+
+    border-right: 1px solid #12343c;
+}
+
+.system-main {
+    flex: 1;
+
+    min-height: 0;
+
+    overflow: hidden;
+}
+
+.os-info-area {
+    height: 190px;
+
+    flex-shrink: 0;
+
+    padding: 20px 14px;
+
+    box-sizing: border-box;
+}
+/* =========================================
+   JARVIS GLOBAL STATE
+   Stage 5.2
+========================================= */
+
+
+/* -----------------------------------------
+   DEFAULT / READY
+----------------------------------------- */
+
+.jarvis-app {
+    --hud-intensity: 1;
+    --hud-speed: 1;
+    --hud-glow: 1;
+}
+
+
+/* -----------------------------------------
+   LISTENING
+----------------------------------------- */
+
+.jarvis-app.state-listening {
+
+    --hud-intensity: 1.2;
+    --hud-speed: 1.15;
+    --hud-glow: 1.3;
+}
+
+
+/* -----------------------------------------
+   THINKING
+----------------------------------------- */
+
+.jarvis-app.state-thinking {
+
+    --hud-intensity: 1.45;
+    --hud-speed: 1.35;
+    --hud-glow: 1.55;
+}
+
+
+/* -----------------------------------------
+   PROCESSING
+----------------------------------------- */
+
+.jarvis-app.state-processing {
+
+    --hud-intensity: 1.7;
+    --hud-speed: 1.65;
+    --hud-glow: 1.8;
+}
+
+
+/* -----------------------------------------
+   SPEAKING
+----------------------------------------- */
+
+.jarvis-app.state-speaking {
+
+    --hud-intensity: 1.35;
+    --hud-speed: 1.2;
+    --hud-glow: 1.5;
+}
+
+
+/* -----------------------------------------
+   ERROR
+----------------------------------------- */
+
+.jarvis-app.state-error {
+
+    --hud-intensity: 0.8;
+    --hud-speed: 1.3;
+    --hud-glow: 0.7;
+}
+
+
+/* =========================================
+   GLOBAL STATE TRANSITION
+========================================= */
+
+.jarvis-app .core-area,
+.jarvis-app .system-panel-area,
+.jarvis-app .status-panel-area,
+.jarvis-app .network-area {
+
+    transition:
+        opacity 0.35s ease,
+        filter 0.35s ease;
+}
+
+
+/* =========================================
+   THINKING / PROCESSING
+========================================= */
+
+.jarvis-app.state-thinking .network-area,
+.jarvis-app.state-processing .network-area {
+
+    box-shadow:
+        inset 0 0 20px
+        rgba(32, 199, 230, 0.035);
+}
+
+
+/* =========================================
+   SPEAKING
+========================================= */
+
+.jarvis-app.state-speaking .network-area {
+
+    box-shadow:
+        inset 0 0 18px
+        rgba(32, 199, 230, 0.025);
+}
+
+
+/* =========================================
+   ERROR
+========================================= */
+
+.jarvis-app.state-error .core-area,
+.jarvis-app.state-error .system-panel-area,
+.jarvis-app.state-error .status-panel-area,
+.jarvis-app.state-error .network-area {
+
+    filter: brightness(0.94);
+}

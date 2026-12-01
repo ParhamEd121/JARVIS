@@ -1,0 +1,350 @@
+/* =========================================
+   MEMORY EDITOR
+========================================= */
+
+.memory-editor-panel {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    box-sizing: border-box;
+
+    background: #020c11;
+
+    border: 1px solid #12343c;
+
+    color: #8edff2;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.memory-editor-header {
+    width: 100%;
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    box-sizing: border-box;
+
+    padding: 0 14px;
+
+    background: #031319;
+
+    border-bottom: 1px solid #12343c;
+
+    flex-shrink: 0;
+}
+
+
+.memory-editor-title {
+    color: #20c7e6;
+
+    font-size: 11px;
+
+    letter-spacing: 2px;
+
+    text-align: center;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   HEADER BUTTONS
+========================================= */
+
+.memory-back-button,
+.memory-save-button {
+    height: 28px;
+
+    min-width: 62px;
+
+    padding: 0 10px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    border: 1px solid #145263;
+
+    background: #031319;
+
+    color: #6faebb;
+
+    font-family: inherit;
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.15s ease,
+        background 0.15s ease,
+        color 0.15s ease;
+}
+
+
+.memory-back-button:hover,
+.memory-save-button:hover {
+    border-color: #20c7e6;
+
+    background: #071d25;
+
+    color: #20c7e6;
+}
+
+
+/* =========================================
+   EDITOR CONTENT
+========================================= */
+
+.memory-editor-content {
+    flex: 1;
+
+    min-height: 0;
+
+    padding: 12px;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+
+    display: flex;
+}
+
+
+/* =========================================
+   TEXTAREA
+========================================= */
+
+.memory-editor-textarea {
+    width: 100%;
+    height: 100%;
+
+    resize: none;
+
+    box-sizing: border-box;
+
+    padding: 14px;
+
+    border: 1px solid #123f4a;
+
+    outline: none;
+
+    background: #01080c;
+
+    color: #8edff2;
+
+    font-family:
+        "Consolas",
+        "Courier New",
+        monospace;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+
+    letter-spacing: 0.2px;
+
+    caret-color: #20c7e6;
+
+    overflow-y: auto;
+}
+
+
+/* =========================================
+   TEXTAREA FOCUS
+========================================= */
+
+.memory-editor-textarea:focus {
+    border-color: #20c7e6;
+
+    box-shadow:
+        0 0 8px rgba(32, 199, 230, 0.08);
+}
+
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+.memory-editor-textarea::-webkit-scrollbar {
+    width: 5px;
+}
+
+
+.memory-editor-textarea::-webkit-scrollbar-track {
+    background: #01080c;
+}
+
+
+.memory-editor-textarea::-webkit-scrollbar-thumb {
+    background: #123f4a;
+}
+
+
+.memory-editor-textarea::-webkit-scrollbar-thumb:hover {
+    background: #20c7e6;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.memory-editor-footer {
+    width: 100%;
+    height: 30px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    box-sizing: border-box;
+
+    padding: 0 14px;
+
+    background: #031319;
+
+    border-top: 1px solid #12343c;
+
+    color: #4d8491;
+
+    font-size: 8px;
+
+    letter-spacing: 1.2px;
+
+    flex-shrink: 0;
+}
+/* =========================================
+   MEMORY ITEM LIST
+========================================= */
+
+.memory-items-list {
+    width: 100%;
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    overflow-y: auto;
+    min-height: 0;
+    padding-right: 4px;
+}
+
+.memory-item-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    width: 100%;
+}
+
+.memory-item-number {
+    flex: 0 0 25px;
+    padding-top: 9px;
+    color: #3f8795;
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 10px;
+}
+
+.memory-item-input {
+    flex: 1;
+    min-width: 0;
+    min-height: 36px;
+    resize: vertical;
+    box-sizing: border-box;
+    padding: 8px 10px;
+    border: 1px solid #123f4a;
+    outline: none;
+    background: #01080c;
+    color: #8edff2;
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.memory-item-input:focus {
+    border-color: #20c7e6;
+}
+
+.memory-delete-button {
+    flex: 0 0 28px;
+    width: 28px;
+    height: 28px;
+    border: 1px solid #56333b;
+    background: #160d11;
+    color: #d58a96;
+    font-size: 19px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.memory-delete-button:hover {
+    border-color: #bd6475;
+    background: #241117;
+    color: #ff9bad;
+}
+
+.memory-add-button {
+    flex-shrink: 0;
+    align-self: flex-start;
+    margin-top: 12px;
+    padding: 8px 12px;
+    border: 1px dashed #145263;
+    background: #031319;
+    color: #6faebb;
+    font-family: inherit;
+    font-size: 9px;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+.memory-add-button:hover {
+    border-color: #20c7e6;
+    color: #20c7e6;
+}
+
+.memory-message {
+    padding: 18px 10px;
+    color: #6faebb;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.memory-error {
+    flex-shrink: 0;
+    padding: 8px 10px;
+    border: 1px solid #70404a;
+    background: #1b0d12;
+    color: #f0a0ad;
+    font-size: 10px;
+}
+
+.memory-status-error {
+    color: #f0a0ad;
+}
+
+.memory-save-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.memory-editor-content {
+    flex-direction: column;
+    overflow-y: auto;
+}

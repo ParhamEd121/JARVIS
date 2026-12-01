@@ -1,0 +1,85 @@
+.core-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.visualizer {
+    position: relative;
+
+    width: 260px;
+    height: 260px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ring {
+    position: absolute;
+
+    border: 1px solid #38d9ff;
+    border-radius: 50%;
+}
+
+.ring-outer {
+    width: 260px;
+    height: 260px;
+}
+
+.ring-middle {
+    width: 205px;
+    height: 205px;
+}
+
+.ring-inner {
+    width: 150px;
+    height: 150px;
+}
+
+.core-center {
+    width: 90px;
+    height: 90px;
+
+    border: 1px solid #38d9ff;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 12px;
+    letter-spacing: 3px;
+
+    box-shadow: 0 0 25px #38d9ff33;
+}
+.status-area {
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 28px;
+
+    border-bottom: 1px solid #12343c;
+}
+
+.system-area,
+.status-panel-area,
+.chat-area {
+    border-color: #12343c;
+}
+
+.system-area {
+    border-right: 1px solid #12343c;
+}
+
+.status-panel-area {
+    border-left: 1px solid #12343c;
+}
+
+.chat-area {
+    border-top: 1px solid #12343c;
+
+    padding: 20px 28px;
+}

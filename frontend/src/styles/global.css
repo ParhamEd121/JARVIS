@@ -1,0 +1,76 @@
+/* =========================================
+   GLOBAL RESET
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+
+html,
+body,
+#root {
+    width: 100%;
+    height: 100%;
+
+    margin: 0;
+    padding: 0;
+}
+
+
+/* =========================================
+   BODY
+========================================= */
+
+body {
+    overflow: hidden;
+
+    background: #01070a;
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* =========================================
+   ROOT
+========================================= */
+
+#root {
+    overflow: hidden;
+}
+/* =========================================
+   JARVIS TYPOGRAPHY SYSTEM
+========================================= */
+
+:root {
+
+    --font-ui:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    --text-primary: #a8e9f4;
+    --text-secondary: #73c9d8;
+    --text-label: #4f8794;
+    --text-muted: #315863;
+    --text-accent: #20c7e6;
+
+    --font-xs: 9px;
+    --font-sm: 10px;
+    --font-md: 12px;
+    --font-lg: 14px;
+    --font-xl: 18px;
+
+    --tracking-xs: 1px;
+    --tracking-sm: 1.3px;
+    --tracking-md: 1.6px;
+    --tracking-lg: 2px;
+}
+
+html,
+body,
+button,
+input,
+textarea {
+    font-family: var(--font-ui);
+}

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+.vscode/
+frontend/node_modules/
+frontend/*.json
+models/
+*.md 
+Total characters coded.txt
+*.log

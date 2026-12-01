@@ -1,0 +1,248 @@
+.jarvis-header {
+
+    height: 72px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 24px;
+
+    box-sizing: border-box;
+
+    background: #02090d;
+
+    border-bottom: 1px solid #12343c;
+
+    color: #8edff2;
+}
+
+
+/* ========================================
+   LOGO
+======================================== */
+
+.header-logo {
+
+    min-width: 210px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+
+}
+
+
+.logo-core {
+
+    width: 28px;
+    height: 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid #19d5f5;
+
+    border-radius: 50%;
+
+    box-sizing: border-box;
+
+    box-shadow:
+        0 0 10px rgba(25, 213, 245, 0.25);
+
+}
+
+
+.logo-core-inner {
+
+    width: 9px;
+    height: 9px;
+
+    border: 1px solid #19d5f5;
+
+    border-radius: 50%;
+
+}
+
+
+.logo-text {
+
+    color: #19d5f5;
+
+    font-size: 23px;
+    font-weight: 600;
+
+    letter-spacing: 4px;
+
+}
+
+
+/* ========================================
+   SPACER
+======================================== */
+
+.header-spacer {
+
+    flex: 1;
+
+}
+
+
+/* ========================================
+   CONNECTION
+======================================== */
+
+.header-connection {
+
+    min-width: 125px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    padding: 0 18px;
+
+    border-left: 1px solid #12343c;
+
+}
+
+
+.connection-icon {
+
+    width: 17px;
+    height: 17px;
+
+    opacity: 0.9;
+
+    filter:
+        brightness(0)
+        saturate(100%)
+        invert(76%)
+        sepia(65%)
+        saturate(600%)
+        hue-rotate(115deg);
+
+}
+
+
+.connection-info {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+
+}
+
+
+.connection-info strong {
+
+    color: #a8fbea;
+
+    font-size: 11px;
+
+    letter-spacing: 1px;
+
+}
+
+
+.connection-info small {
+
+    color: #4f7079;
+
+    font-size: 8px;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* ========================================
+   CLOCK
+======================================== */
+
+.header-clock {
+
+    min-width: 135px;
+
+    padding: 0 18px;
+
+    text-align: right;
+
+    border-left: 1px solid #12343c;
+
+}
+
+
+.clock-time {
+
+    color: #19d5f5;
+
+    font-size: 19px;
+
+    letter-spacing: 2px;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+
+.clock-date {
+
+    margin-top: 4px;
+
+    color: #52747d;
+
+    font-size: 8px;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* ========================================
+   USER
+======================================== */
+
+.header-user {
+
+    min-width: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 7px;
+
+    padding-left: 15px;
+
+}
+
+
+.user-status {
+
+    width: 6px;
+    height: 6px;
+
+    border-radius: 50%;
+
+    background: #19d5f5;
+
+    box-shadow:
+        0 0 7px rgba(25, 213, 245, 0.7);
+
+}
+
+
+.user-name {
+
+    color: #668b94;
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+
+}

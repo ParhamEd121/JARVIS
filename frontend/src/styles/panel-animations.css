@@ -1,0 +1,311 @@
+/* =========================================
+   JARVIS PANEL ANIMATION SYSTEM
+========================================= */
+
+
+/* =========================================
+   GLOBAL PANEL ATMOSPHERE
+========================================= */
+
+.status-panel,
+.network-panel,
+.os-info-panel,
+.quick-access-panel,
+.chat-panel {
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   PANEL ENERGY SWEEP
+========================================= */
+
+.status-panel::after,
+.network-panel::after,
+.os-info-panel::after,
+.quick-access-panel::after,
+.chat-panel::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+
+    left: -120%;
+
+    width: 45%;
+
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(32, 199, 230, 0.035),
+            rgba(32, 199, 230, 0.08),
+            rgba(32, 199, 230, 0.035),
+            transparent
+        );
+
+    animation:
+        panel-energy-sweep 9s ease-in-out infinite;
+}
+
+
+@keyframes panel-energy-sweep {
+
+    0% {
+        left: -120%;
+    }
+
+    20% {
+        left: 120%;
+    }
+
+    100% {
+        left: 120%;
+    }
+
+}
+
+
+/* =========================================
+   STATUS PULSE
+========================================= */
+
+.status-panel {
+
+    animation:
+        status-breathe 4s ease-in-out infinite;
+}
+
+
+@keyframes status-breathe {
+
+    0%,
+    100% {
+        box-shadow:
+            inset 0 0 0 rgba(32, 199, 230, 0);
+    }
+
+    50% {
+        box-shadow:
+            inset 0 0 22px rgba(32, 199, 230, 0.025);
+    }
+
+}
+
+
+/* =========================================
+   NETWORK INDICATOR
+========================================= */
+
+.network-status-dot {
+
+    animation:
+        network-pulse 2s ease-in-out infinite;
+}
+
+
+@keyframes network-pulse {
+
+    0%,
+    100% {
+        opacity: 0.35;
+
+        box-shadow:
+            0 0 0 rgba(32, 199, 230, 0);
+    }
+
+    50% {
+        opacity: 1;
+
+        box-shadow:
+            0 0 7px rgba(32, 199, 230, 0.65);
+    }
+
+}
+
+
+/* =========================================
+   OS INFO SIGNAL
+========================================= */
+
+.os-info-status {
+
+    animation:
+        os-status-pulse 3.2s ease-in-out infinite;
+}
+
+
+@keyframes os-status-pulse {
+
+    0%,
+    100% {
+        opacity: 0.45;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+}
+
+
+/* =========================================
+   QUICK ACCESS
+========================================= */
+
+.quick-access-button {
+
+    transition:
+        border-color 180ms ease,
+        background 180ms ease,
+        transform 180ms ease,
+        box-shadow 180ms ease;
+}
+
+
+.quick-access-button:hover {
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 0 14px rgba(32, 199, 230, 0.08);
+}
+
+
+.quick-access-button:active {
+
+    transform: translateY(0);
+
+    background: #08232b;
+}
+
+
+/* =========================================
+   CHAT INPUT
+========================================= */
+
+.chat-input-box {
+
+    transition:
+        border-color 180ms ease,
+        box-shadow 180ms ease;
+}
+
+
+.chat-input-box:focus-within {
+
+    border-color: #1b8197;
+
+    box-shadow:
+        0 0 12px rgba(32, 199, 230, 0.06);
+}
+
+
+/* =========================================
+   CHAT BUTTONS
+========================================= */
+
+.send-button,
+.voice-button {
+
+    transition:
+        background 180ms ease,
+        border-color 180ms ease,
+        box-shadow 180ms ease,
+        transform 120ms ease;
+}
+
+
+.send-button:active,
+.voice-button:active {
+
+    transform: scale(0.94);
+}
+
+
+/* =========================================
+   ACTIVE VOICE
+========================================= */
+
+.voice-button.active {
+
+    animation:
+        voice-active-pulse 1.8s ease-in-out infinite;
+}
+
+
+@keyframes voice-active-pulse {
+
+    0%,
+    100% {
+
+        box-shadow:
+            0 0 0 rgba(32, 199, 230, 0);
+    }
+
+    50% {
+
+        box-shadow:
+            0 0 16px rgba(32, 199, 230, 0.12);
+    }
+
+}
+
+
+/* =========================================
+   CHAT MESSAGE
+========================================= */
+
+.chat-message {
+
+    animation:
+        message-arrive 420ms ease-out both;
+}
+
+
+@keyframes message-arrive {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(5px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+
+}
+
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .status-panel,
+    .status-panel::after,
+    .network-status-dot,
+    .os-info-status,
+    .voice-button.active,
+    .chat-message {
+
+        animation: none !important;
+    }
+
+}

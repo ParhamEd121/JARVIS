@@ -1,0 +1,2114 @@
+/* =========================================
+   CORE PANEL
+========================================= */
+
+.core-panel {
+
+    width: 100%;
+    height: 100%;
+
+    min-width: 0;
+    min-height: 0;
+
+    box-sizing: border-box;
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    padding: 16px 14px;
+
+    overflow: hidden;
+
+    background: #02090d;
+
+    border: 1px solid #12343c;
+
+    color: #8edff2;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.core-header {
+
+    width: 100%;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding-bottom: 10px;
+
+    border-bottom: 1px solid #0d2931;
+
+    color: #4f7d87;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================================
+   VISUALIZER
+========================================= */
+
+.core-visualizer {
+
+    width: min(430px, 52%);
+
+    aspect-ratio: 1 / 1;
+
+    min-width: 240px;
+    min-height: 240px;
+
+    max-width: 430px;
+    max-height: 430px;
+
+    position: relative;
+
+    flex-shrink: 1;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin: 8px auto 4px;
+
+}
+
+
+/* =========================================
+   AMBIENT GLOW
+========================================= */
+
+.core-glow {
+
+    position: absolute;
+
+    width: 42%;
+    height: 42%;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(20, 205, 240, 0.11) 0%,
+            rgba(20, 205, 240, 0.045) 35%,
+            rgba(20, 205, 240, 0) 72%
+        );
+
+    pointer-events: none;
+
+}
+
+
+/* =========================================
+   SVG HUD
+========================================= */
+
+.core-hud {
+
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    overflow: visible;
+}
+
+
+/* =========================================
+   BASE RINGS
+========================================= */
+
+.hud-ring {
+
+    fill: none;
+
+    vector-effect: non-scaling-stroke;
+}
+
+
+.hud-ring-faint {
+
+    stroke: #0c3944;
+
+    stroke-width: 1;
+
+    opacity: 0.7;
+}
+
+
+.hud-ring-thin {
+
+    stroke: #125363;
+
+    stroke-width: 1;
+
+    opacity: 0.85;
+}
+
+
+.hud-ring-medium {
+
+    stroke: #176274;
+
+    stroke-width: 1;
+
+    opacity: 0.9;
+}
+
+
+.hud-ring-inner {
+
+    stroke: #1a7385;
+
+    stroke-width: 1;
+
+    opacity: 0.95;
+}
+
+
+/* =========================================
+   DASHED RING
+========================================= */
+
+.hud-ring-dashed {
+
+    stroke: #104654;
+
+    stroke-width: 1;
+
+    stroke-dasharray: 2 7;
+
+    opacity: 0.9;
+}
+
+
+/* =========================================
+   DOTTED RING
+========================================= */
+
+.hud-ring-dotted {
+
+    stroke: #0d4b59;
+
+    stroke-width: 1;
+
+    stroke-dasharray: 1 5;
+
+    opacity: 0.8;
+}
+
+
+/* =========================================
+   RADIAL LINES
+========================================= */
+
+.hud-radials line {
+
+    stroke: #0a3039;
+
+    stroke-width: 1;
+
+    opacity: 0.55;
+
+    vector-effect: non-scaling-stroke;
+}
+
+
+/* =========================================
+   TICKS
+========================================= */
+
+.hud-tick {
+
+    stroke: #0f5261;
+
+    stroke-width: 1;
+
+    opacity: 0.7;
+
+    vector-effect: non-scaling-stroke;
+}
+
+
+.hud-tick-major {
+
+    stroke: #1a9db6;
+
+    stroke-width: 1.4;
+
+    opacity: 0.9;
+}
+
+
+/* =========================================
+   ARCS
+========================================= */
+
+.hud-arc {
+
+    fill: none;
+
+    stroke: #16c9e8;
+
+    stroke-linecap: butt;
+
+    vector-effect: non-scaling-stroke;
+}
+
+
+/* Large arcs */
+
+.hud-arc-large {
+
+    stroke-width: 3;
+
+    opacity: 0.85;
+
+}
+
+
+/* Medium arcs */
+
+.hud-arc-medium {
+
+    stroke-width: 2;
+
+    opacity: 0.9;
+
+}
+
+
+/* Inner arcs */
+
+.hud-arc-inner {
+
+    stroke-width: 2;
+
+    opacity: 0.95;
+
+}
+
+
+/* =========================================
+   CENTER TARGET
+========================================= */
+
+.hud-center-ring {
+
+    fill: none;
+
+    stroke: #20c7e6;
+
+    stroke-width: 1.2;
+
+    opacity: 0.95;
+
+    vector-effect: non-scaling-stroke;
+
+}
+
+
+.hud-center-ring-inner {
+
+    stroke: #0f5363;
+
+    opacity: 0.9;
+}
+
+
+/* =========================================
+   CROSSHAIR
+========================================= */
+
+.hud-crosshair {
+
+    stroke: #1dbdd9;
+
+    stroke-width: 1;
+
+    opacity: 0.75;
+
+    vector-effect: non-scaling-stroke;
+}
+
+
+/* =========================================
+   DOTS
+========================================= */
+
+.hud-dot {
+
+    fill: #20c7e6;
+
+    opacity: 0.9;
+
+}
+
+
+.hud-dot-small {
+
+    fill: #147f95;
+
+    opacity: 0.75;
+
+}
+
+
+/* =========================================
+   CENTER LABEL
+========================================= */
+
+.core-center {
+
+    position: absolute;
+
+    width: 112px;
+    height: 112px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(3, 17, 22, 0.96) 0%,
+            rgba(3, 17, 22, 0.9) 65%,
+            rgba(3, 17, 22, 0.65) 100%
+        );
+
+    border: 1px solid #20c7e6;
+
+    box-shadow:
+        0 0 18px rgba(20, 200, 230, 0.09),
+        inset 0 0 25px rgba(20, 200, 230, 0.07);
+}
+
+
+.core-name {
+
+    color: #20d6f5;
+
+    font-size: 16px;
+
+    letter-spacing: 3px;
+
+    font-weight: 500;
+
+    text-shadow:
+        0 0 10px rgba(32, 214, 245, 0.35);
+}
+
+
+/* =========================================
+   CHAT
+========================================= */
+
+.core-chat {
+
+    width: 100%;
+
+    min-width: 0;
+
+    min-height: 0;
+
+    flex: 1 1 auto;
+
+    margin-top: 2px;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   INFORMATION
+========================================= */
+
+.core-info {
+
+    width: 100%;
+
+    flex-shrink: 0;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 1px;
+
+    margin-top: 8px;
+
+    border: 1px solid #0d2931;
+}
+
+
+.core-info-item {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 4px;
+
+    padding: 7px 6px;
+
+    background: #031116;
+}
+
+
+.core-info-item span {
+
+    color: #3f6973;
+
+    font-size: 9px;
+
+    letter-spacing: 1.5px;
+}
+
+
+.core-info-item strong {
+
+    color: #73c9d8;
+
+    font-size: 11px;
+
+    font-weight: 400;
+
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .core-visualizer {
+
+        width: min(360px, 50%);
+
+        min-width: 210px;
+        min-height: 210px;
+
+    }
+
+    .core-center {
+
+        width: 92px;
+        height: 92px;
+    }
+
+    .core-name {
+
+        font-size: 13px;
+    }
+
+}
+
+
+@media (max-height: 750px) {
+
+    .core-panel {
+
+        padding-top: 10px;
+        padding-bottom: 8px;
+    }
+
+    .core-visualizer {
+
+        width: min(300px, 42%);
+
+        min-width: 190px;
+        min-height: 190px;
+
+        margin-top: 4px;
+    }
+
+    .core-center {
+
+        width: 82px;
+        height: 82px;
+    }
+
+    .core-name {
+
+        font-size: 19px;
+        letter-spacing: 3px;
+    }
+
+    .core-info {
+
+        margin-top: 5px;
+    }
+
+    .core-info-item {
+
+        padding: 5px;
+    }
+
+}
+/* =========================================
+   CORE ANIMATION SYSTEM
+========================================= */
+
+.core-hud {
+    transform-origin: center;
+    animation: core-hud-breathe 6s ease-in-out infinite;
+}
+
+
+/* =========================================
+   OUTER ROTATION
+========================================= */
+
+.core-hud .hud-ring-dashed {
+    transform-box: fill-box;
+    transform-origin: center;
+
+    animation:
+        core-rotate-clockwise 32s linear infinite;
+}
+
+
+/* =========================================
+   LARGE ARCS
+========================================= */
+
+.core-hud .hud-arc-large {
+    transform-box: fill-box;
+    transform-origin: center;
+
+    animation:
+        core-rotate-clockwise 24s linear infinite;
+}
+
+
+/* =========================================
+   MEDIUM SYSTEM
+========================================= */
+
+.core-hud .hud-arc-medium {
+    transform-box: fill-box;
+    transform-origin: center;
+
+    animation:
+        core-rotate-counter 17s linear infinite;
+}
+
+
+/* =========================================
+   INNER SYSTEM
+========================================= */
+
+.core-hud .hud-arc-inner {
+    transform-box: fill-box;
+    transform-origin: center;
+
+    animation:
+        core-rotate-clockwise 11s linear infinite;
+}
+
+
+/* =========================================
+   CENTER RINGS
+========================================= */
+
+.hud-center-ring {
+    animation:
+        core-center-pulse 3s ease-in-out infinite;
+}
+
+
+/* =========================================
+   CORE GLOW
+========================================= */
+
+.core-glow {
+    animation:
+        core-glow-pulse 3.5s ease-in-out infinite;
+}
+
+
+/* =========================================
+   CENTER
+========================================= */
+
+.core-center {
+    animation:
+        core-center-breathe 4s ease-in-out infinite;
+}
+
+
+/* =========================================
+   ROTATION
+========================================= */
+
+@keyframes core-rotate-clockwise {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+@keyframes core-rotate-counter {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(-360deg);
+    }
+
+}
+
+
+/* =========================================
+   HUD BREATHING
+========================================= */
+
+@keyframes core-hud-breathe {
+
+    0%,
+    100% {
+        transform: scale(0.985);
+    }
+
+    50% {
+        transform: scale(1);
+    }
+
+}
+
+
+/* =========================================
+   CENTER PULSE
+========================================= */
+
+@keyframes core-center-pulse {
+
+    0%,
+    100% {
+        opacity: 0.65;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+}
+
+
+/* =========================================
+   GLOW PULSE
+========================================= */
+
+@keyframes core-glow-pulse {
+
+    0%,
+    100% {
+        transform: scale(0.9);
+
+        opacity: 0.45;
+    }
+
+    50% {
+        transform: scale(1.15);
+
+        opacity: 0.9;
+    }
+
+}
+
+
+/* =========================================
+   CENTER BREATHE
+========================================= */
+
+@keyframes core-center-breathe {
+
+    0%,
+    100% {
+        box-shadow:
+            0 0 18px rgba(20, 200, 230, 0.06),
+            inset 0 0 25px rgba(20, 200, 230, 0.05);
+    }
+
+    50% {
+        box-shadow:
+            0 0 28px rgba(20, 200, 230, 0.14),
+            inset 0 0 32px rgba(20, 200, 230, 0.10);
+    }
+
+}
+/* =========================================
+   CORE ANIMATION — STAGE 2
+   HUD MICRO ANIMATIONS
+========================================= */
+
+
+/* =========================================
+   TICK MICRO PULSE
+========================================= */
+
+.hud-ticks {
+    transform-box: fill-box;
+    transform-origin: center;
+
+    animation: hud-ticks-breathe 4s ease-in-out infinite;
+}
+
+
+@keyframes hud-ticks-breathe {
+
+    0%,
+    100% {
+        opacity: 0.72;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+}
+
+
+/* =========================================
+   MAJOR TICKS
+========================================= */
+
+.hud-tick-major {
+    animation: major-tick-pulse 2.8s ease-in-out infinite;
+}
+
+
+@keyframes major-tick-pulse {
+
+    0%,
+    100% {
+        opacity: 0.55;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+}
+
+
+/* =========================================
+   RADIAL SYSTEM
+========================================= */
+
+.hud-radials {
+    animation: radial-pulse 5s ease-in-out infinite;
+}
+
+
+@keyframes radial-pulse {
+
+    0%,
+    100% {
+        opacity: 0.45;
+    }
+
+    50% {
+        opacity: 0.85;
+    }
+
+}
+
+
+/* =========================================
+   OUTER ARC ENERGY
+========================================= */
+
+.hud-arc-large:nth-of-type(1) {
+    animation:
+        core-rotate-clockwise 24s linear infinite,
+        arc-energy-pulse 3.2s ease-in-out infinite;
+}
+
+
+.hud-arc-large:nth-of-type(2) {
+    animation:
+        core-rotate-clockwise 31s linear infinite,
+        arc-energy-pulse 4.4s ease-in-out infinite;
+}
+
+
+.hud-arc-large:nth-of-type(3) {
+    animation:
+        core-rotate-clockwise 19s linear infinite,
+        arc-energy-pulse 2.7s ease-in-out infinite;
+}
+
+
+@keyframes arc-energy-pulse {
+
+    0%,
+    100% {
+        opacity: 0.45;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+}
+
+
+/* =========================================
+   MEDIUM ARC ENERGY
+========================================= */
+
+.hud-arc-medium:nth-of-type(1) {
+    animation:
+        core-rotate-counter 17s linear infinite,
+        medium-arc-pulse 2.5s ease-in-out infinite;
+}
+
+
+.hud-arc-medium:nth-of-type(2) {
+    animation:
+        core-rotate-counter 22s linear infinite,
+        medium-arc-pulse 3.8s ease-in-out infinite;
+}
+
+
+.hud-arc-medium:nth-of-type(3) {
+    animation:
+        core-rotate-counter 13s linear infinite,
+        medium-arc-pulse 3s ease-in-out infinite;
+}
+
+
+@keyframes medium-arc-pulse {
+
+    0%,
+    100% {
+        opacity: 0.45;
+    }
+
+    50% {
+        opacity: 0.95;
+    }
+
+}
+
+
+/* =========================================
+   INNER ARC ENERGY
+========================================= */
+
+.hud-arc-inner:nth-of-type(1) {
+    animation:
+        core-rotate-clockwise 11s linear infinite,
+        inner-arc-pulse 1.8s ease-in-out infinite;
+}
+
+
+.hud-arc-inner:nth-of-type(2) {
+    animation:
+        core-rotate-clockwise 15s linear infinite,
+        inner-arc-pulse 2.6s ease-in-out infinite;
+}
+
+
+.hud-arc-inner:nth-of-type(3) {
+    animation:
+        core-rotate-clockwise 8s linear infinite,
+        inner-arc-pulse 2.1s ease-in-out infinite;
+}
+
+
+@keyframes inner-arc-pulse {
+
+    0%,
+    100% {
+        opacity: 0.35;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+}
+
+
+/* =========================================
+   CORE DOTS
+========================================= */
+
+.hud-dot {
+    animation: core-dot-pulse 2.4s ease-in-out infinite;
+}
+
+
+.hud-dot:nth-of-type(2) {
+    animation-delay: 0.6s;
+}
+
+
+.hud-dot:nth-of-type(3) {
+    animation-delay: 1.2s;
+}
+
+
+.hud-dot:nth-of-type(4) {
+    animation-delay: 1.8s;
+}
+
+
+@keyframes core-dot-pulse {
+
+    0%,
+    100% {
+        opacity: 0.35;
+
+        filter:
+            drop-shadow(0 0 0 rgba(32, 199, 230, 0));
+    }
+
+    50% {
+        opacity: 1;
+
+        filter:
+            drop-shadow(0 0 5px rgba(32, 199, 230, 0.8));
+    }
+
+}
+
+
+/* =========================================
+   SMALL DOTS
+========================================= */
+
+.hud-dot-small {
+    animation: small-dot-pulse 3.7s ease-in-out infinite;
+}
+
+
+.hud-dot-small:nth-of-type(2) {
+    animation-delay: 0.9s;
+}
+
+
+.hud-dot-small:nth-of-type(3) {
+    animation-delay: 1.8s;
+}
+
+
+.hud-dot-small:nth-of-type(4) {
+    animation-delay: 2.7s;
+}
+
+
+@keyframes small-dot-pulse {
+
+    0%,
+    100% {
+        opacity: 0.25;
+    }
+
+    50% {
+        opacity: 0.85;
+    }
+
+}
+
+
+/* =========================================
+   CENTER TARGET ENERGY
+========================================= */
+
+.hud-center-ring {
+
+    animation:
+        core-center-pulse 3s ease-in-out infinite,
+        center-ring-glow 3s ease-in-out infinite;
+}
+
+
+@keyframes center-ring-glow {
+
+    0%,
+    100% {
+        filter:
+            drop-shadow(0 0 0 rgba(32, 199, 230, 0));
+    }
+
+    50% {
+        filter:
+            drop-shadow(0 0 5px rgba(32, 199, 230, 0.45));
+    }
+
+}
+
+
+/* =========================================
+   CROSSHAIR
+========================================= */
+
+.hud-crosshair {
+    animation: crosshair-pulse 3s ease-in-out infinite;
+}
+
+
+@keyframes crosshair-pulse {
+
+    0%,
+    100% {
+        opacity: 0.35;
+    }
+
+    50% {
+        opacity: 0.9;
+    }
+
+}
+
+
+/* =========================================
+   SCANNING EFFECT
+========================================= */
+
+.core-visualizer::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 7%;
+    right: 7%;
+
+    top: 10%;
+
+    height: 1px;
+
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(32, 199, 230, 0.0),
+            rgba(32, 199, 230, 0.65),
+            rgba(32, 199, 230, 0.0),
+            transparent
+        );
+
+    box-shadow:
+        0 0 8px rgba(32, 199, 230, 0.3);
+
+    opacity: 0;
+
+    animation: core-scan 6s linear infinite;
+}
+
+
+@keyframes core-scan {
+
+    0% {
+        top: 10%;
+        opacity: 0;
+    }
+
+    8% {
+        opacity: 0.75;
+    }
+
+    48% {
+        opacity: 0.35;
+    }
+
+    92% {
+        opacity: 0.75;
+    }
+
+    100% {
+        top: 90%;
+        opacity: 0;
+    }
+
+}
+/* =========================================
+   CORE ANIMATION — STAGE 3
+   ACTIVE CORE / ENERGY SYSTEM
+========================================= */
+
+
+/* =========================================
+   MAIN CORE ENERGY
+========================================= */
+
+.core-visualizer {
+    isolation: isolate;
+}
+
+
+/* =========================================
+   OUTER HUD — SLOW ROTATION
+========================================= */
+
+.core-hud .hud-ring-dashed {
+    animation:
+        core-outer-spin 28s linear infinite,
+        core-ring-breathe 4s ease-in-out infinite;
+}
+
+
+@keyframes core-outer-spin {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* =========================================
+   OUTER ENERGY ARCS
+========================================= */
+
+.hud-arc-large {
+    animation:
+        core-energy-spin 13s linear infinite,
+        core-energy-flicker 2.8s ease-in-out infinite;
+}
+
+
+.hud-arc-large:nth-child(2n) {
+    animation-duration:
+        19s,
+        3.6s;
+}
+
+
+@keyframes core-energy-spin {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+@keyframes core-energy-flicker {
+
+    0%,
+    100% {
+        opacity: 0.35;
+    }
+
+    20% {
+        opacity: 0.85;
+    }
+
+    45% {
+        opacity: 0.5;
+    }
+
+    70% {
+        opacity: 1;
+    }
+}
+
+
+/* =========================================
+   MID CORE — OPPOSITE DIRECTION
+========================================= */
+
+.hud-arc-medium {
+    animation:
+        core-mid-spin 9s linear infinite,
+        core-mid-energy 2.2s ease-in-out infinite;
+}
+
+
+@keyframes core-mid-spin {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(-360deg);
+    }
+
+}
+
+
+@keyframes core-mid-energy {
+
+    0%,
+    100% {
+        opacity: 0.3;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+}
+
+
+/* =========================================
+   INNER CORE — FAST ROTATION
+========================================= */
+
+.hud-arc-inner {
+    animation:
+        core-inner-spin 5s linear infinite,
+        core-inner-pulse 1.5s ease-in-out infinite;
+}
+
+
+@keyframes core-inner-spin {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+@keyframes core-inner-pulse {
+
+    0%,
+    100% {
+        opacity: 0.25;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+}
+
+
+/* =========================================
+   CORE RINGS — BREATHING
+========================================= */
+
+.hud-center-ring {
+
+    animation:
+        core-center-pulse 2.4s ease-in-out infinite,
+        core-ring-breathe 2.4s ease-in-out infinite;
+}
+
+
+@keyframes core-ring-breathe {
+
+    0%,
+    100% {
+        opacity: 0.55;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+}
+
+
+/* =========================================
+   CENTRAL CORE
+========================================= */
+
+.core-center {
+
+    animation:
+        core-center-energy 2.8s ease-in-out infinite;
+}
+
+
+@keyframes core-center-energy {
+
+    0%,
+    100% {
+
+        transform: scale(0.96);
+
+        box-shadow:
+            0 0 15px rgba(20, 200, 230, 0.05),
+            inset 0 0 20px rgba(20, 200, 230, 0.04);
+    }
+
+    50% {
+
+        transform: scale(1.045);
+
+        box-shadow:
+            0 0 35px rgba(20, 200, 230, 0.22),
+            0 0 70px rgba(20, 200, 230, 0.07),
+            inset 0 0 35px rgba(20, 200, 230, 0.13);
+    }
+
+}
+
+
+/* =========================================
+   JARVIS TEXT
+========================================= */
+
+.core-name {
+
+    animation:
+        core-text-pulse 2.8s ease-in-out infinite;
+}
+
+
+@keyframes core-text-pulse {
+
+    0%,
+    100% {
+
+        opacity: 0.72;
+
+        text-shadow:
+            0 0 5px rgba(32, 214, 245, 0.2);
+    }
+
+    50% {
+
+        opacity: 1;
+
+        text-shadow:
+            0 0 10px rgba(32, 214, 245, 0.55),
+            0 0 22px rgba(32, 214, 245, 0.2);
+    }
+
+}
+
+
+/* =========================================
+   RADIAL GRID — ACTIVE SIGNAL
+========================================= */
+
+.hud-radials {
+
+    animation:
+        radial-energy 3.5s ease-in-out infinite;
+}
+
+
+@keyframes radial-energy {
+
+    0%,
+    100% {
+        opacity: 0.25;
+    }
+
+    50% {
+        opacity: 0.8;
+    }
+
+}
+
+
+/* =========================================
+   MAJOR TICKS — SIGNAL SEQUENCE
+========================================= */
+
+.hud-tick-major {
+
+    animation:
+        tick-signal 2s ease-in-out infinite;
+}
+
+
+.hud-tick-major:nth-child(2) {
+    animation-delay: 0.15s;
+}
+
+.hud-tick-major:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.hud-tick-major:nth-child(4) {
+    animation-delay: 0.45s;
+}
+
+.hud-tick-major:nth-child(5) {
+    animation-delay: 0.6s;
+}
+
+.hud-tick-major:nth-child(6) {
+    animation-delay: 0.75s;
+}
+
+
+@keyframes tick-signal {
+
+    0%,
+    100% {
+        opacity: 0.25;
+    }
+
+    40% {
+        opacity: 1;
+    }
+
+    60% {
+        opacity: 0.65;
+    }
+
+}
+
+
+/* =========================================
+   CORE DOTS
+========================================= */
+
+.hud-dot {
+
+    animation:
+        dot-energy 1.8s ease-in-out infinite;
+}
+
+
+@keyframes dot-energy {
+
+    0%,
+    100% {
+
+        opacity: 0.2;
+
+        transform: scale(0.7);
+    }
+
+    50% {
+
+        opacity: 1;
+
+        transform: scale(1.6);
+
+        filter:
+            drop-shadow(
+                0 0 7px
+                rgba(32, 214, 245, 0.9)
+            );
+    }
+
+}
+
+
+/* =========================================
+   SMALL ORBIT DOTS
+========================================= */
+
+.hud-dot-small {
+
+    animation:
+        orbit-signal 3s ease-in-out infinite;
+}
+
+
+@keyframes orbit-signal {
+
+    0%,
+    100% {
+        opacity: 0.15;
+    }
+
+    50% {
+        opacity: 1;
+
+        filter:
+            drop-shadow(
+                0 0 5px
+                rgba(32, 199, 230, 0.8)
+            );
+    }
+
+}
+
+
+/* =========================================
+   SCANNER
+========================================= */
+
+.core-visualizer::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 5%;
+    right: 5%;
+
+    top: 5%;
+
+    height: 2px;
+
+    pointer-events: none;
+
+    z-index: 10;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent 0%,
+            transparent 15%,
+            rgba(32, 199, 230, 0.1) 35%,
+            rgba(32, 230, 255, 0.9) 50%,
+            rgba(32, 199, 230, 0.1) 65%,
+            transparent 85%,
+            transparent 100%
+        );
+
+    box-shadow:
+        0 0 10px rgba(32, 214, 245, 0.7),
+        0 0 25px rgba(32, 214, 245, 0.25);
+
+    opacity: 0;
+
+    animation:
+        core-scanner 4.5s ease-in-out infinite;
+}
+
+
+@keyframes core-scanner {
+
+    0% {
+
+        top: 8%;
+
+        opacity: 0;
+    }
+
+    8% {
+
+        opacity: 1;
+    }
+
+    45% {
+
+        opacity: 0.75;
+    }
+
+    50% {
+
+        opacity: 1;
+    }
+
+    92% {
+
+        opacity: 0.6;
+    }
+
+    100% {
+
+        top: 92%;
+
+        opacity: 0;
+    }
+
+}
+
+
+/* =========================================
+   ENERGY WAVE
+========================================= */
+
+.core-visualizer::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 20%;
+    height: 20%;
+
+    left: 40%;
+    top: 40%;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(32, 214, 245, 0.65);
+
+    pointer-events: none;
+
+    z-index: 5;
+
+    animation:
+        energy-wave 2.8s ease-out infinite;
+}
+
+
+@keyframes energy-wave {
+
+    0% {
+
+        transform: scale(0.4);
+
+        opacity: 0.9;
+    }
+
+    60% {
+
+        opacity: 0.25;
+    }
+
+    100% {
+
+        transform: scale(4.2);
+
+        opacity: 0;
+    }
+
+}
+
+
+/* =========================================
+   GLOBAL CORE ATMOSPHERE
+========================================= */
+
+.core-glow {
+
+    animation:
+        atmosphere-pulse 2.8s ease-in-out infinite;
+}
+
+
+@keyframes atmosphere-pulse {
+
+    0%,
+    100% {
+
+        transform: scale(0.85);
+
+        opacity: 0.35;
+    }
+
+    35% {
+
+        transform: scale(1);
+
+        opacity: 0.65;
+    }
+
+    65% {
+
+        transform: scale(1.15);
+
+        opacity: 0.9;
+    }
+
+}
+/* =========================================
+   STATE BASE
+========================================= */
+
+.core-panel {
+    --core-speed: 1;
+    --core-intensity: 1;
+}
+
+
+/* =========================================
+   READY
+========================================= */
+
+.core-panel.state-ready {
+
+    --core-speed: 1;
+    --core-intensity: 1;
+}
+
+
+/* =========================================
+   LISTENING
+========================================= */
+
+.core-panel.state-listening {
+
+    --core-speed: 0.75;
+    --core-intensity: 1.2;
+}
+
+
+/* =========================================
+   THINKING
+========================================= */
+
+.core-panel.state-thinking {
+
+    --core-speed: 0.45;
+    --core-intensity: 1.6;
+}
+
+
+/* =========================================
+   PROCESSING
+========================================= */
+
+.core-panel.state-processing {
+
+    --core-speed: 0.3;
+    --core-intensity: 1.9;
+}
+
+
+/* =========================================
+   SPEAKING
+========================================= */
+
+.core-panel.state-speaking {
+
+    --core-speed: 0.65;
+    --core-intensity: 1.45;
+}
+
+
+/* =========================================
+   ERROR
+========================================= */
+
+.core-panel.state-error {
+
+    --core-speed: 0.5;
+    --core-intensity: 0.7;
+}
+/* =========================================
+   STATE BASE VARIABLES
+========================================= */
+
+.core-panel {
+    --core-rotation-large: 13s;
+    --core-rotation-medium: 9s;
+    --core-rotation-inner: 5s;
+
+    --core-pulse: 2.8s;
+    --core-scanner: 4.5s;
+
+    --core-opacity: 1;
+    --core-glow: 1;
+}
+
+
+/* =========================================
+   READY
+========================================= */
+
+.core-panel.state-ready {
+
+    --core-rotation-large: 13s;
+    --core-rotation-medium: 9s;
+    --core-rotation-inner: 5s;
+
+    --core-pulse: 2.8s;
+    --core-scanner: 4.5s;
+
+    --core-opacity: 1;
+    --core-glow: 1;
+}
+
+
+/* =========================================
+   LISTENING
+========================================= */
+
+.core-panel.state-listening {
+
+    --core-rotation-large: 10s;
+    --core-rotation-medium: 7s;
+    --core-rotation-inner: 4s;
+
+    --core-pulse: 1.8s;
+    --core-scanner: 3.2s;
+
+    --core-opacity: 1.15;
+    --core-glow: 1.35;
+}
+
+
+/* =========================================
+   THINKING
+========================================= */
+
+.core-panel.state-thinking {
+
+    --core-rotation-large: 7s;
+    --core-rotation-medium: 4.8s;
+    --core-rotation-inner: 2.8s;
+
+    --core-pulse: 1.5s;
+    --core-scanner: 2.2s;
+
+    --core-opacity: 1.2;
+    --core-glow: 1.7;
+}
+
+
+/* =========================================
+   PROCESSING
+========================================= */
+
+.core-panel.state-processing {
+
+    --core-rotation-large: 4.5s;
+    --core-rotation-medium: 3.2s;
+    --core-rotation-inner: 1.8s;
+
+    --core-pulse: 1.1s;
+    --core-scanner: 1.5s;
+
+    --core-opacity: 1.35;
+    --core-glow: 2;
+}
+
+
+/* =========================================
+   SPEAKING
+========================================= */
+
+.core-panel.state-speaking {
+
+    --core-rotation-large: 9s;
+    --core-rotation-medium: 6s;
+    --core-rotation-inner: 3.8s;
+
+    --core-pulse: 0.9s;
+    --core-scanner: 3.8s;
+
+    --core-opacity: 1.2;
+    --core-glow: 1.5;
+}
+
+
+/* =========================================
+   ERROR
+========================================= */
+
+.core-panel.state-error {
+
+    --core-rotation-large: 6s;
+    --core-rotation-medium: 4s;
+    --core-rotation-inner: 2.5s;
+
+    --core-pulse: 0.7s;
+    --core-scanner: 1.2s;
+
+    --core-opacity: 0.9;
+    --core-glow: 0.8;
+}
+
+
+/* =========================================
+   APPLY ROTATION SPEED
+========================================= */
+
+.core-panel .hud-arc-large {
+
+    animation-duration:
+        var(--core-rotation-large),
+        2.8s;
+}
+
+
+.core-panel .hud-arc-medium {
+
+    animation-duration:
+        var(--core-rotation-medium),
+        2.2s;
+}
+
+
+.core-panel .hud-arc-inner {
+
+    animation-duration:
+        var(--core-rotation-inner),
+        1.5s;
+}
+
+
+/* =========================================
+   CENTER PULSE
+========================================= */
+
+.core-panel .core-center {
+
+    animation-duration:
+        var(--core-pulse);
+}
+
+
+/* =========================================
+   CENTER TEXT
+========================================= */
+
+.core-panel .core-name {
+
+    animation-duration:
+        var(--core-pulse);
+}
+
+
+/* =========================================
+   SCANNER
+========================================= */
+
+.core-panel .core-visualizer::after {
+
+    animation-duration:
+        var(--core-scanner);
+}
+
+
+/* =========================================
+   STATE GLOW
+========================================= */
+
+.core-panel.state-thinking .core-center,
+.core-panel.state-processing .core-center {
+
+    box-shadow:
+        0 0 35px
+        rgba(20, 200, 230, 0.25),
+
+        0 0 70px
+        rgba(20, 200, 230, 0.08),
+
+        inset 0 0 35px
+        rgba(20, 200, 230, 0.15);
+}
+
+
+/* =========================================
+   LISTENING
+========================================= */
+
+.core-panel.state-listening .core-center {
+
+    box-shadow:
+        0 0 30px
+        rgba(20, 200, 230, 0.2),
+
+        0 0 60px
+        rgba(20, 200, 230, 0.08),
+
+        inset 0 0 30px
+        rgba(20, 200, 230, 0.12);
+}
+
+
+/* =========================================
+   SPEAKING
+========================================= */
+
+.core-panel.state-speaking .core-center {
+
+    animation-name:
+        speaking-core-pulse;
+}
+
+
+@keyframes speaking-core-pulse {
+
+    0%,
+    100% {
+
+        transform: scale(0.97);
+
+        box-shadow:
+            0 0 18px
+            rgba(20, 200, 230, 0.1);
+    }
+
+    25% {
+
+        transform: scale(1.035);
+
+        box-shadow:
+            0 0 32px
+            rgba(20, 200, 230, 0.2);
+    }
+
+    50% {
+
+        transform: scale(1.07);
+
+        box-shadow:
+            0 0 45px
+            rgba(20, 200, 230, 0.28);
+    }
+
+    75% {
+
+        transform: scale(1.025);
+    }
+
+}
+
+
+/* =========================================
+   ERROR
+========================================= */
+
+.core-panel.state-error .core-center {
+
+    animation-name:
+        error-core-pulse;
+}
+
+
+@keyframes error-core-pulse {
+
+    0%,
+    100% {
+
+        transform: scale(0.96);
+
+        opacity: 0.65;
+    }
+
+    50% {
+
+        transform: scale(1.04);
+
+        opacity: 1;
+    }
+
+}
