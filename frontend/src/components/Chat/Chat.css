@@ -91,7 +91,10 @@
 
     min-height: 0;
 
-    overflow: hidden;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: #145263 #020c11;
 
     padding: 14px 16px;
 
@@ -101,6 +104,24 @@
 
     gap: 14px;
 
+}
+
+.chat-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+.chat-content::-webkit-scrollbar-track {
+    background: #020c11;
+}
+
+.chat-content::-webkit-scrollbar-thumb {
+    border: 2px solid #020c11;
+    border-radius: 8px;
+    background: #145263;
+}
+
+.chat-content::-webkit-scrollbar-thumb:hover {
+    background: #20c7e6;
 }
 
 
